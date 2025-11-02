@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eclipse-userlibraries>
+  <library name="Maven: org.glassfish.jaxb:jaxb-runtime:2.3.1">
+    <archive path="D:/MAVEN—local repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/jaxb-runtime-2.3.1.jar" />
+  </library>
+  <library name="Maven: javax.xml.bind:jaxb-api:2.3.1">
+    <archive path="D:/MAVEN—local repository/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar" />
+  </library>
+  <library name="Maven: com.sun.xml.fastinfoset:FastInfoset:1.2.15">
+    <archive path="D:/MAVEN—local repository/com/sun/xml/fastinfoset/FastInfoset/1.2.15/FastInfoset-1.2.15.jar" />
+  </library>
+  <library name="Maven: org.jvnet.staxex:stax-ex:1.8">
+    <archive path="D:/MAVEN—local repository/org/jvnet/staxex/stax-ex/1.8/stax-ex-1.8.jar" />
+  </library>
+  <library name="Maven: com.sun.istack:istack-commons-runtime:3.0.7">
+    <archive path="D:/MAVEN—local repository/com/sun/istack/istack-commons-runtime/3.0.7/istack-commons-runtime-3.0.7.jar" />
+  </library>
+  <library name="Maven: org.glassfish.jaxb:txw2:2.3.1">
+    <archive path="D:/MAVEN—local repository/org/glassfish/jaxb/txw2/2.3.1/txw2-2.3.1.jar" />
+  </library>
+  <library name="Maven: javax.activation:javax.activation-api:1.2.0">
+    <archive path="D:/MAVEN—local repository/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar" />
+  </library>
+</eclipse-userlibraries>
+

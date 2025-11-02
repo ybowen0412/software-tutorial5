@@ -49,7 +49,12 @@
         </executions>
         <configuration>
           <!-- The package of your generated sources -->
-          <packageName>com.example.myschema</packageName>
+          <packageName>nz.ac.massey.cs.sdc.parsers</packageName>
+<!--            <sourceType>xmlschema</sourceType>-->
+<!--            <sources>-->
+<!--                <source>src/main/xsd</source>-->
+<!--            </sources>-->
+
           <outputDirectory>src/main/java</outputDirectory>
           <generateEpisode>false</generateEpisode>
           <clearOutputDir>false</clearOutputDir>
